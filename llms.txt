@@ -4,6 +4,9 @@
 
 ## Key pages
 - [This week in Redmond](https://www.redmonddispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [Redmond road closures this week](https://www.redmonddispatch.com/road-closures/): planned road, lane, ramp and transit closures, each with its agency notice
+- [Things to do in Redmond this weekend](https://www.redmonddispatch.com/this-weekend/): Friday to Sunday, dated and linked to each organizer
+- [What's being built in Redmond](https://www.redmonddispatch.com/whats-being-built/): land-use applications, hearings and comment deadlines by street and file number
 - [Redmond news](https://www.redmonddispatch.com/news/): every story, newest first
 - [Reader asked](https://www.redmonddispatch.com/asked/): readers' questions answered from the public record
 - [Standards](https://www.redmonddispatch.com/standards/): publisher, sources, sponsors, corrections
